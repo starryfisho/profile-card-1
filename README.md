@@ -16,7 +16,7 @@ A pastel-themed responsive profile card UI built with pure HTML & CSS.
 ---
 
 ## About the Project
-A front-end practice project recreating a modern social-media style profile card — avatar, name, profession, social icons, and action buttons — styled entirely with CSS (no frameworks).
+A front-end practice project recreating a modern social-media style profile card - avatar, name, profession, social icons, and action buttons - styled entirely with CSS (no frameworks).
 
 ---
 
@@ -42,7 +42,7 @@ Single-page static UI focused on layout, spacing, and pastel color theory (flexb
 ---
 
 ## Dependencies
-No package manager used — Font Awesome loaded via CDN:
+No package manager used - Font Awesome loaded via CDN:
 ```html
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 ```
@@ -55,7 +55,7 @@ No package manager used — Font Awesome loaded via CDN:
 git clone https://github.com/rifatunnesarifa/profile-card-1.git
 cd profile-card-1
 ```
-2. Open `index.html` directly in a browser — no build step needed.
+2. Open `index.html` directly in a browser - no build step needed.
 
 ---
 
