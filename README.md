@@ -23,7 +23,7 @@ A front-end practice project recreating a modern social-media style profile card
 ## Project Overview
 Single-page static UI focused on layout, spacing, and pastel color theory (flexbox-based centering, soft pink background, bordered card).
 
-![Preview](images/zeninmaki.jpg)
+![Preview](images/screenshot.png)
 
 ---
 
